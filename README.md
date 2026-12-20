@@ -44,3 +44,7 @@ Lista curada com **185+ calculadoras e geradores interativos 100% gratuitos (zer
 - [Gerador Grátis de Miniaturas Tilt-Shift & Operários Macro 4K no Google Veo 3](https://jr-fernando.github.io/gerador-prompt-miniatura-3d-tilt-shift-diorama-veo-3-2027/) — Vídeos virais sem idioma (`@videosviraisiabot`).
 - [Gerador Grátis de Captação de Matrículas IA 24h: Escolas, Idiomas & Autoescolas](https://jr-fernando.github.io/gerador-matriculas-ia-escolas-cursos-autoescolas-maps-2027/) — Atendimento 24h via Google Maps (`@AtendeBotB2BProBot`).
 - [Gerador Grátis de Pin SEO p/ Pinterest & Google Imagens](https://jr-fernando.github.io/gerador-pin-seo-pinterest-trafego-organico-telegram-2027/) — Tráfego orgânico contínuo (`@DivulgaTurboBRBot`).
+
+- [Gerador Grátis de Comercial Unboxing Mágico Explosivo 4K no Google Veo 3](https://jr-fernando.github.io/gerador-prompt-unboxing-magico-explosivo-produto-veo-3-2027/) — Comerciais de alto impacto (`@videosviraisiabot`).
+- [Gerador Grátis de Triagem IA 24h: Assistência Técnica de Celular & Ar-Condicionado](https://jr-fernando.github.io/gerador-ia-assistencia-tecnica-celular-ar-condicionado-2027/) — Pré-orçamento em 5s via Google Maps (`@AtendeBotB2BProBot`).
+- [Gerador Grátis de Roteiro & Prompt 3D: Shorts Bíblicos & Motivacionais](https://jr-fernando.github.io/gerador-shorts-biblicos-historias-motivacionais-3d-ia-2027/) — Cenas ilustrativas 3D (`@AnimaHistoriasTVBot`).
