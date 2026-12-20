@@ -34,3 +34,9 @@ Lista curada com **185+ calculadoras e geradores interativos 100% gratuitos (zer
 - 🚀 **[Divulgar Link, Loja ou Canal em Grupos a partir de R$ 9,90 PIX (@DivulgaTurboBRBot)](https://paylume.fans/l/kit-divulga-gratis)**
 - 🏆 **[Diretório Pesquisável Completo (185+ Ferramentas Gratuitas)](https://jr-fernando.github.io/central-100-ferramentas-gratis-ia-vendas-pix-telegram-2027/)**
 - 📚 **[Biblioteca com 54 E-books PDF Gratuitos c/ QR Code](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)**
+
+## Alto Ticket Solar/Móveis, Timelapses 4K Veo 3 & SEO LinkedIn/Medium (216 Ferramentas + 65 PDFs)
+- [Gerador Grátis de Pré-Orçamento IA 24h: Energia Solar, Marcenarias & Reformas](https://jr-fernando.github.io/gerador-orcamento-ia-energia-solar-marcenaria-reformas-2027/) — Triagem 24h via Google Maps (@AtendeBotB2BProBot).
+- [Gerador Grátis de Prompt JSON: Timelapse de Reforma & Piscina 4K no Veo 3](https://jr-fernando.github.io/gerador-prompt-timelapse-reforma-piscina-construcao-veo-3/) — Vídeos Antes -> Depois (@videosviraisiabot).
+- [Gerador Grátis de Artigo SEO p/ LinkedIn Pulse & Medium (DA 95+)](https://jr-fernando.github.io/gerador-artigo-linkedin-pulse-medium-seo-leads-organicos-2027/) — Tráfego orgânico Google em 24h (@DivulgaTurboBRBot).
+- [65 E-books PDF Grátis com QR Vetorial](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)
