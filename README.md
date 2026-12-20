@@ -1,2 +1,36 @@
-# awesome-ferramentas-ia-marketing-vendas-gratis
-Awesome Ferramentas Gratuitas de IA p/ Vendas no PIX, Google Maps 5 Estrelas, Prompts Google Veo 3 em Português &amp; 54 Playbooks PDF (2027)
+# Awesome Ferramentas Gratuitas de IA: Google Maps 5★, Google Veo 3 & Vendas PIX (2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+Lista curada com **185+ calculadoras e geradores interativos 100% gratuitos (zero cadastro)** + **54 playbooks em PDF com QR Code** para negócios locais, afiliados Shopee/TikTok Shop, canais dark e prestadores de serviços.
+
+---
+
+## 📍 Negócios Locais: Google Maps 5 Estrelas & Secretária IA 24h
+- 🏥 **[Calculadora de Pacientes Perdidos fora do Expediente (Clínicas & Estética)](https://jr-fernando.github.io/calculadora-pacientes-perdidos-google-maps-clinicas-ia-2027/)**
+- 🖨️ **[Gerador de Placa de Balcão 'Avalie-nos 5★ no Google Maps' p/ Imprimir](https://jr-fernando.github.io/gerador-placa-balcao-avaliacao-5-estrelas-google-maps-gratis/)**
+- ⭐ **[Gerador de Pedido de Avaliação 5★ + Resposta SEO Local](https://jr-fernando.github.io/gerador-link-avaliacao-5-estrelas-google-maps-comercios-ia-2027/)**
+- 🍕 **[Pizzarias, Hamburguerias & Sushi: Pedido Direto no PIX Sem Taxa de 27%](https://jr-fernando.github.io/gerador-anuncio-pizzaria-hamburgueria-delivery-direto-pix-2027/)**
+- 💈 **[Barbearias, Salões & Manicure: Agenda Lotada no PIX](https://jr-fernando.github.io/gerador-anuncio-barbearia-salao-beleza-agenda-sabado-pix-2027/)**
+- 🐾 **[Pet Shops, Banho & Tosa e Clínicas Veterinárias: Clube Mensal PIX](https://jr-fernando.github.io/gerador-anuncio-pet-shop-banho-tosa-veterinaria-agenda-pix-2027/)**
+- 🏋️‍♂️ **[Academias, Studios de Pilates & Personal Trainers: Aula Experimental 24h](https://jr-fernando.github.io/gerador-anuncio-academia-pilates-personal-matricula-pix-2027/)**
+- 🚗 **[Oficinas Mecânicas & Estética Automotiva: Revisão Agendada 24h](https://jr-fernando.github.io/gerador-anuncio-oficina-mecanica-estetica-automotiva-ia-2027/)**
+- 🎓 **[Matrículas 2027: Escolas, Cursos de Idiomas & Autoescolas CNH](https://jr-fernando.github.io/gerador-anuncio-matricula-escolas-cursos-autoescola-ia-2027/)**
+- 🤖 **Bot Oficial Secretária IA 24h:** [@AtendeBotB2BProBot](https://paylume.fans/l/maps-secretaria-ia)
+
+---
+
+## 🎬 Vídeos Virais no Google Veo 3 (Fala Nativa PT-BR) & Pixar 3D
+- 🦫 **[Capivara, Gato & Cachorro Caramelo Vlogger c/ Selfie Falando PT-BR](https://jr-fernando.github.io/gerador-prompt-capivara-gato-vlogger-falando-portugues-veo-3/)**
+- 🎙️ **[Podcast Viral de Bebês Executivos & Pets Falando Português](https://jr-fernando.github.io/gerador-prompt-podcast-ia-personagens-falando-portugues-veo-3/)**
+- 🎤 **[Entrevista de Rua c/ Microfone Falando Português no Veo 3](https://jr-fernando.github.io/gerador-prompt-entrevista-rua-microfone-portugues-veo-3-2027/)**
+- 📺 **[Gancho 'Plantão de Telejornal' (45%+ Retenção em 3s)](https://jr-fernando.github.io/gerador-prompt-plantao-telejornal-ancora-falando-veo-3-2027/)**
+- 💎 **[ASMR Corte de Frutas de Vidro & Cristal 4K 60fps](https://jr-fernando.github.io/gerador-prompt-asmr-frutas-vidro-cristal-corte-veo-3-2027/)**
+- 🏛️ **[POV 1ª Pessoa 'Acordando na História / Bíblia' no Veo 3](https://jr-fernando.github.io/gerador-prompt-pov-primeira-pessoa-viagem-tempo-veo-3-2027/)**
+- 🍓 **[Diálogos 18s Frutas & Objetos 3D Estilo Pixar (Cenas Ilustrativas + Método)](https://jr-fernando.github.io/gerador-dialogo-frutas-objetos-falantes-3d-pixar-veo-3-2027/)**
+- 🎬 **Bots Oficiais 24h:** [@videosviraisiabot](https://paylume.fans/l/veo3-manual-gratis) • [@AnimaHistoriasTVBot](https://paylume.fans/l/frutas-3d-gratis)
+
+---
+
+## 📢 Divulgação Sem Bloqueio, Achadinhos Shopee & Tráfego Orgânico
+- 🚀 **[Divulgar Link, Loja ou Canal em Grupos a partir de R$ 9,90 PIX (@DivulgaTurboBRBot)](https://paylume.fans/l/kit-divulga-gratis)**
+- 🏆 **[Diretório Pesquisável Completo (185+ Ferramentas Gratuitas)](https://jr-fernando.github.io/central-100-ferramentas-gratis-ia-vendas-pix-telegram-2027/)**
+- 📚 **[Biblioteca com 54 E-books PDF Gratuitos c/ QR Code](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)**
