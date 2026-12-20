@@ -40,3 +40,7 @@ Lista curada com **185+ calculadoras e geradores interativos 100% gratuitos (zer
 - [Gerador Grátis de Prompt JSON: Timelapse de Reforma & Piscina 4K no Veo 3](https://jr-fernando.github.io/gerador-prompt-timelapse-reforma-piscina-construcao-veo-3/) — Vídeos Antes -> Depois (@videosviraisiabot).
 - [Gerador Grátis de Artigo SEO p/ LinkedIn Pulse & Medium (DA 95+)](https://jr-fernando.github.io/gerador-artigo-linkedin-pulse-medium-seo-leads-organicos-2027/) — Tráfego orgânico Google em 24h (@DivulgaTurboBRBot).
 - [65 E-books PDF Grátis com QR Vetorial](https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html)
+
+- [Gerador Grátis de Miniaturas Tilt-Shift & Operários Macro 4K no Google Veo 3](https://jr-fernando.github.io/gerador-prompt-miniatura-3d-tilt-shift-diorama-veo-3-2027/) — Vídeos virais sem idioma (`@videosviraisiabot`).
+- [Gerador Grátis de Captação de Matrículas IA 24h: Escolas, Idiomas & Autoescolas](https://jr-fernando.github.io/gerador-matriculas-ia-escolas-cursos-autoescolas-maps-2027/) — Atendimento 24h via Google Maps (`@AtendeBotB2BProBot`).
+- [Gerador Grátis de Pin SEO p/ Pinterest & Google Imagens](https://jr-fernando.github.io/gerador-pin-seo-pinterest-trafego-organico-telegram-2027/) — Tráfego orgânico contínuo (`@DivulgaTurboBRBot`).
