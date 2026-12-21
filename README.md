@@ -48,3 +48,7 @@ Lista curada com **185+ calculadoras e geradores interativos 100% gratuitos (zer
 - [Gerador Grátis de Comercial Unboxing Mágico Explosivo 4K no Google Veo 3](https://jr-fernando.github.io/gerador-prompt-unboxing-magico-explosivo-produto-veo-3-2027/) — Comerciais de alto impacto (`@videosviraisiabot`).
 - [Gerador Grátis de Triagem IA 24h: Assistência Técnica de Celular & Ar-Condicionado](https://jr-fernando.github.io/gerador-ia-assistencia-tecnica-celular-ar-condicionado-2027/) — Pré-orçamento em 5s via Google Maps (`@AtendeBotB2BProBot`).
 - [Gerador Grátis de Roteiro & Prompt 3D: Shorts Bíblicos & Motivacionais](https://jr-fernando.github.io/gerador-shorts-biblicos-historias-motivacionais-3d-ia-2027/) — Cenas ilustrativas 3D (`@AnimaHistoriasTVBot`).
+
+- [Gerador Grátis de Comercial Gastronômico Macro 4K p/ Hamburgueria & Pizzaria no Veo 3](https://jr-fernando.github.io/gerador-comercial-food-porn-hamburgueria-pizzaria-veo-3-2027/) — Comerciais 120fps (`@videosviraisiabot`).
+- [Gerador Grátis de Triagem IA 24h: Escritórios de Contabilidade & Abertura de CNPJ](https://jr-fernando.github.io/gerador-ia-escritorio-contabilidade-abertura-cnpj-maps-2027/) — Recorrência B2B no Google Maps (`@AtendeBotB2BProBot`).
+- [Gerador Grátis de Proposta Freelancer IA (Workana, 99Freelas & Upwork)](https://jr-fernando.github.io/calculadora-proposta-freelancer-ia-workana-upwork-dolar-2027/) — Feche projetos em PIX e dólar (`@VagasHomeOfficeDolarBot`).
