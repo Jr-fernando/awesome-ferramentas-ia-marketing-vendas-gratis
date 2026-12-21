@@ -52,3 +52,7 @@ Lista curada com **185+ calculadoras e geradores interativos 100% gratuitos (zer
 - [Gerador Grátis de Comercial Gastronômico Macro 4K p/ Hamburgueria & Pizzaria no Veo 3](https://jr-fernando.github.io/gerador-comercial-food-porn-hamburgueria-pizzaria-veo-3-2027/) — Comerciais 120fps (`@videosviraisiabot`).
 - [Gerador Grátis de Triagem IA 24h: Escritórios de Contabilidade & Abertura de CNPJ](https://jr-fernando.github.io/gerador-ia-escritorio-contabilidade-abertura-cnpj-maps-2027/) — Recorrência B2B no Google Maps (`@AtendeBotB2BProBot`).
 - [Gerador Grátis de Proposta Freelancer IA (Workana, 99Freelas & Upwork)](https://jr-fernando.github.io/calculadora-proposta-freelancer-ia-workana-upwork-dolar-2027/) — Feche projetos em PIX e dólar (`@VagasHomeOfficeDolarBot`).
+
+- [Simulador Grátis de Receita Perdida Fora do Expediente no Google Maps + Script IA 24h](https://jr-fernando.github.io/simulador-perda-orcamentos-noturnos-google-maps-ia-2027/) — Feche clientes B2B (`@AtendeBotB2BProBot`).
+- [Gerador Grátis de Storyboard 3 Cenas (24s Contínuos) no Google Veo 3.1](https://jr-fernando.github.io/gerador-storyboard-3-cenas-consistente-google-veo-3-2027/) — Vídeos completos de 24s (`@videosviraisiabot`).
+- [Gerador Grátis de Review 22s Sem Aparecer (Shopee, Mercado Livre & TikTok Shop)](https://jr-fernando.github.io/gerador-video-review-22s-shopee-mercadolivre-tiktok-ia-2027/) — Afiliados (`@DivulgaTurboBRBot`).
